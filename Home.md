@@ -1,5 +1,7 @@
 # Immich Relay Wiki
 
+Welcome to the Immich Relay Wiki.
+
 Immich Relay copies original media from Immich to Android over ADB. Google
 Photos backs up the Android folder separately.
 
